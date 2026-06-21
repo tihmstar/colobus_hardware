@@ -1,12 +1,12 @@
-%TF.GenerationSoftware,KiCad,Pcbnew,8.0.7*%
-%TF.CreationDate,2025-04-15T10:47:43+02:00*%
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.3*%
+%TF.CreationDate,2026-06-21T13:23:34+09:00*%
 %TF.ProjectId,colobus_hardware,636f6c6f-6275-4735-9f68-617264776172,rev?*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Paste,Bot*%
 %TF.FilePolarity,Positive*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 8.0.7) date 2025-04-15 10:47:43*
+G04 Created by KiCad (PCBNEW 10.0.3) date 2026-06-21 13:23:34*
 %MOMM*%
 %LPD*%
 G01*
