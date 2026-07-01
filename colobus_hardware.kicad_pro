@@ -69,7 +69,13 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -204,7 +210,10 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.4
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -231,7 +240,16 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.8,
+          "drill": 0.3
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -519,7 +537,6 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -765,15 +782,24 @@
         "filename": "colobus_hardware.kicad_sch",
         "name": "colobus_hardware",
         "uuid": "0e78f387-2470-476e-9352-50270ab79d95"
+      },
+      {
+        "filename": "usb-hub.kicad_sch",
+        "name": "USB",
+        "uuid": "b90266af-5405-47b2-b0bd-79b6806e01bb"
       }
     ],
-    "used_designators": "R8-9,J4,#PWR44,#PWR49-50",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
     [
       "0e78f387-2470-476e-9352-50270ab79d95",
       "colobus_hardware"
+    ],
+    [
+      "b90266af-5405-47b2-b0bd-79b6806e01bb",
+      "USB"
     ]
   ],
   "text_variables": {},
