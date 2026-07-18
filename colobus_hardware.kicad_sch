@@ -12688,7 +12688,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+		(property "Footprint" "easyeda2kicad:IND-SMD_L2.0-W1.6_AOTA-B201610S3R3-101-T"
 			(at 49.53 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -12710,7 +12710,7 @@
 				)
 			)
 		)
-		(property "Description" "MLZ1608M3R3WT000"
+		(property "Description" ""
 			(at 49.53 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -12732,7 +12732,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1330240"
+		(property "LCSC Part" "C42411119"
 			(at 49.53 71.12 0)
 			(hide yes)
 			(show_name no)
